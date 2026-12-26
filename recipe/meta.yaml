@@ -3,7 +3,7 @@
 
 package:
   name: r-soildb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: da66f4559178b77d38057ce7f7beae60a5dac7cb5a61830bf10f954754eb2f6c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
